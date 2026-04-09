@@ -1,0 +1,17 @@
+# Node Dependencies (Massive JS files)
+node_modules/
+
+# Tauri Build Artifacts (This blocks the 1.48GB folder!)
+src-tauri/target/
+
+# Ignore compiled C++ executables in the root folder
+*.exe
+*.obj
+*.pdb
+
+# Exception: WE DO want to keep the Tauri sidecar engine so the app can run!
+!src-tauri/GameBoosterEngine-x86_64-pc-windows-msvc.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
